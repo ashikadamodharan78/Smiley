@@ -111,13 +111,13 @@ Validate the HTML and CSS code and execute the web application in Localhost.
   </script>
 </body>
 </html>
-
 ```
 
 
 ## OUTPUT
 
-<img width="837" height="742" alt="WhatsApp Image 2026-12-08 at 2 26 39 PM" src="https://github.com/user-attachments/assets/e6ca1433-1e5e-4167-bd14-d21627551497" />
+<img width="837" height="742" alt="WhatsApp Image 2026-12-08 at 2 26 39 PM" src="https://github.com/user-attachments/assets/edb253f5-5b1e-4235-a9b3-723ff790ea17" />
+
 
 
 ## RESULT
